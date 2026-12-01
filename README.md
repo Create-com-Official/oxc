@@ -1,3 +1,9 @@
+> **Create.com fork.** This is `withastro/oxc` at `e5e100ab` (the rev `@astrojs/compiler-rs@0.5.3` pins) plus
+> withastro/oxc#15: escape `JSXIdentifier` names in ESTree JSON, so an attribute name with a backslash still gives valid JSON.
+> It is a source dependency of the [Create-com-Official/compiler-rs](https://github.com/Create-com-Official/compiler-rs)
+> branch `create/compiler-rs-0.5.3`; nothing is published from here. Drop this branch when withastro/oxc#15 merges
+> and compiler-rs pins a rev that contains it.
+
 <p align="center">
   <br>
   <br>
